@@ -61,7 +61,7 @@ This project follows a feature-driven, clean architecture approach:
 - [Flutter](https://flutter.dev/) - Cross-platform UI toolkit
 - [Riverpod](https://riverpod.dev/) - Reactive state management
 - [sqflite](https://pub.dev/packages/sqflite) & [sqflite_common_ffi](https://pub.dev/packages/sqflite_common_ffi) - SQLite local database
-- [pdf](https://pub.dev/packages/pdf) - Document export 
+
 
 ## License
 
